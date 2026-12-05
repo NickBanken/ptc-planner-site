@@ -1,0 +1,1 @@
+import{M as e,S as t,x as n}from"./iso-rloHIwEM.js";function r(r,i){let a=n(),o=t();function s(e){return i.values===void 0?i.pattern===void 0||i.pattern.test(e):i.values.includes(e)}return e({get:()=>{let e=a.query[r];return typeof e==`string`&&s(e)?e:i.defaultValue},set:e=>{o.replace({query:{...a.query,[r]:e===i.defaultValue?void 0:e}})}})}export{r as t};

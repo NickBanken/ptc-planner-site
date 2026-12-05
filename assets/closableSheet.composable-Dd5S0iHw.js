@@ -1,0 +1,1 @@
+import{M as e}from"./iso-rloHIwEM.js";function t(t){return e({get:()=>!0,set:e=>{e||t()}})}export{t};

@@ -1,0 +1,1 @@
+function e(e,t,n,r){let i=[...Object.values(e),...Object.values(t)];if(i.length===0)return!1;if(n===null)return!0;let a=i.some(e=>e.updatedAt>n),o=(r-new Date(n).getTime())/864e5;return a&&o>30}export{e as t};

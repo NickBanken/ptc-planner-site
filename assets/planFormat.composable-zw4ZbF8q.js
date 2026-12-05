@@ -1,0 +1,1 @@
+import{E as e}from"./iso-rloHIwEM.js";import{r as t}from"./isoDate.util-BigiDc39.js";function n(){let n=e();return{formatLongDate:e=>n.d(t(e),`long`),formatMonth:e=>n.d(t(e),`month`),formatOutline:e=>[e.outlineNumber===null?``:`#${e.outlineNumber}`,e.outlineTitle].filter(Boolean).join(` `),formatShortDate:e=>n.d(t(e),`dayMonth`)}}export{n as t};
